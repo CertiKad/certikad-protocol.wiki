@@ -185,10 +185,10 @@
 ## 11. Community & Support
 
 - **Website:** [certikad.io](https://certikad.io)
-- **Litepaper:** [Link]
-- **GitHub:** [Link]
-- **Discord:** [Link]
-- **Socials:** [Twitter/LinkedIn/etc.]
+- **Litepaper:** [Mirror.xyz](https://mirror.xyz/ironmikej.eth/0tWgRW3-Hb_DfXkZwCSJybtaNo03lWNW2oIRusrD4fw)
+- **GitHub:** [#]
+- **Discord:** [Discord](https://discord.com/invite/eyT2k2Ex)
+- **Socials:** [Twitter/LinkedIn/etc.](https://x.com/CertiKad)
 
 ---
 
